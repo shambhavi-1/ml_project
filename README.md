@@ -2,7 +2,9 @@
 
 A Django-based web application that predicts gold prices using machine learning models. The app provides a REST API for making predictions based on financial indicators and technical analysis features.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30347959-46ef-49f3-83c9-42f16e97834b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c81f9e6e-be19-4185-a7de-a6d246e5cdde" />
+
+
 
 
 ## Features
@@ -145,4 +147,5 @@ gold_price_app/
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
 
